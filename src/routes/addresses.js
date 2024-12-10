@@ -1,5 +1,7 @@
 import { BASE_URL_V3 } from "./config";
+import { createRequire } from 'module';
 
+const require = createRequire(import.meta.url);
 export const ADDRESSES = {
   LOGIN: `${BASE_URL_V3}/auth/login`,
   VEHICLES_LIST: `${BASE_URL_V3}/vehicle/list`,
