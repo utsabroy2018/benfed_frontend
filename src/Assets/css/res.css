@@ -1,9 +1,168 @@
 
-
-
-@media only screen and (max-width: 482px) {
+@media only screen and (max-width: 950px) {
+.slide_text_list{display: block !important;}
+.slide_text_list .col-sm-9{max-width: 100% !important;}
+.slide_text_list .col-sm-3{max-width: 100% !important;}
+.slide_img img {border-radius: 30px 30px 0 0;}
+.slide_txt {border-radius: 0 0 30px 30px;}
+.slide_text_sec_ben{padding-bottom: 0;}
 
 }
+
+@media only screen and (max-width: 900px) {
+.welcomeSecLeft{max-width: 100%;}
+.welcomeSecRight{max-width: 100%; margin-top: 25px;}
+
+}
+
+
+@media only screen and (max-width: 850px) {
+.logoArea a img {max-width: 330px;}
+.login ul li a {font-size: 12px; padding: 3px 10px;}
+
+.slide_txt h2 {font-size: 15px; margin: 0 0 12px 0;}
+.slide_txt p {line-height: 20px; font-size: 13px; margin: 0;}
+
+}
+
+@media only screen and (max-width: 767px) {
+.topNavmain {padding: 10px 0;}
+
+  .table_data table {
+    font-size: 14px;
+  }
+
+  .table_data th,
+  .table_data td {
+    padding: 8px;
+  }
+
+}
+
+
+@media only screen and (max-width: 650px) {
+.rightNav ul li a:nth-child(1) img{width: 25px;}
+.rightNav ul li a:nth-child(2) img{width: 21px;}
+.rightNav ul li a:nth-child(3) img{width: 28px;}
+
+.language ul li:first-child a, .leftNav ul li a, .leftNav ul li {font-size: 13px;}
+
+.logosection {display: inline-block;}
+.logoArea{margin: 0; width: 100%; text-align: center; margin-bottom: 10px;}
+.login{margin: 0; width: 100%; text-align: center; margin-bottom: 0; display: none;}
+.login ul{width: 100%;}
+.login ul li{padding: 0;}
+.login ul li:first-child{float: left;}
+.login ul li:last-child{float: right;}
+
+.welcomeSecLeft h1 {font-size: 38px; margin: 0 0 15px 0;}
+
+.gallery_sec_wrap{display: block;}
+.event_ben {width: 100%; max-width: 100%;}
+.gallery_sec_ben {width: 100%; max-width: 100%; margin-top: 35px;}
+
+.slide_txt {padding: 25px 15px 35px 15px;}
+.gallery_sec {padding-bottom: 20px;}
+.faqSec {padding-bottom: 10px;}
+
+.faqCustom .ant-collapse-item .ant-collapse-header {padding: 13px 15px; font-size: 18px;}
+.faqSec .section-header h2 {font-size: 30px; line-height: 30px;}
+.branch_sec {padding:40px 15px 30px 15px;}
+
+.footerLeft ul li {width: 50%; padding-right: 20px;}
+.footerRight ul.address li.phonList{padding-bottom: 0;}
+.footerRight ul.address{margin-bottom: 0;}
+.tabContent .ant-tabs-tab-active, .tabContent .ant-tabs-tab {font-size: 14px; padding: 10px 10px;}
+
+.ant-drawer-body{background: #1b57b0;}
+.topNavmain .menuBar_loginBtn{display: block;}
+.topNavmain .menuBar_loginBtn ul.logi_btn{margin: 0; padding: 0; list-style-type: none; float: right;}
+.topNavmain .menuBar_loginBtn ul.logi_btn li{display: inline-block; padding: 0 0 0 10px;}
+.topNavmain .menuBar_loginBtn ul.logi_btn li a {
+    background: #fff;
+    font-size: 13px;
+    color: #1b57b0;
+    padding: 5px 14px;
+    border-radius: 30px;
+    font-weight: 700;
+    display: inline-block;}
+
+
+
+}
+
+@media only screen and (max-width: 575px) {
+.banner_minister {padding: 20px 0 20px 0;}
+.banner_minister .desktop{display: none;}
+.banner_minister .mobile{display: block;}
+.banner_minister .minister_1{text-align: center; margin-bottom: 15px;}
+.banner_minister .minister_2{text-align: center;}
+/* .banner_minister .minister_2 img{max-width: 250px;} */
+
+.banner_botSec_ben .box_sec{max-width: 360px; margin: 0 auto 25px auto; text-align: center;}
+.banner_botSec_ben {padding: 30px 0 10px 0;}
+
+.award_sec_ben_left_img_sub h3 {margin: 11px 0 20px 0;}
+
+.award_sec_ben_left_img_sub {padding: 25px 0 15px 0;}
+
+}
+
+
+@media only screen and (max-width: 550px) {
+    .rightNav{display: none;}
+    .leftNav{margin: 0; width: 100%;}
+
+    .leftNav ul li:first-child{float: left;}
+    .leftNav ul li:last-child{float: right;}
+
+    .welcomeSecLeft h1 {font-size: 30px; margin: 0 0 15px 0;}
+
+    .table_data_home table thead{display: none;}
+    .table_data_home table tbody tr td{width: 100%; float: left;}
+
+    .table_data_home table tbody tr td:nth-child(1)::before{content: "Sl No.: "; font-weight: 700;}
+    .table_data_home table tbody tr td:nth-child(2)::before{content: "Product: "; font-weight: 700;}
+    .table_data_home table tbody tr td:nth-child(3)::before{content: "Supplier/s: "; font-weight: 700;}
+    .table_data_home table tbody tr td:nth-child(4)::before{content: "Available in Qty.: "; font-weight: 700;}
+    .table_data_home table tbody tr td:nth-child(5)::before{content: "Usages (ব্যবহার): "; font-weight: 700;}
+    .table_data_home table tbody tr td:nth-child(6)::before{content: "Picture of Bag: "; font-weight: 700;}
+}
+
+@media only screen and (max-width: 400px) {
+.footerLeft ul li {width: 100%; padding-right: 0;}
+.footerRight ul.address li.phonList{padding-bottom: 0;}
+.footerRight ul.address{margin-bottom: 0;}
+.footerLeft ul li a {padding-bottom: 5px; padding-top: 5px; font-size: 14px;}
+
+.footerRight ul.address li.addresList, .footerRight ul.address li.emailList, .footerRight ul.address li.phonList,
+.footerRight ul.address li.emailList a{font-size: 13px;}
+
+.footerWhite {font-size: 12px;}
+
+.topNavmain .menuBar_loginBtn ul.logi_btn li a{font-size: 13px; padding: 5px 10px;}
+.topNavmain .menuBar_loginBtn ul.logi_btn li {padding: 0 0 0 7px;}
+
+}
+
+/* .table_data {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table_data table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.table_data th,
+.table_data td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ccc;
+  white-space: nowrap; 
+} */
 
 
 	

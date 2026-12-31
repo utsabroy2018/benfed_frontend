@@ -55,7 +55,7 @@ function TabbedMap() {
                   style={{ cursor: "pointer" }}
                   onClick={() => handleMarkerClick(location)}
                 >
-                  📍
+                  
                 </div>
               </Marker>
             ))}

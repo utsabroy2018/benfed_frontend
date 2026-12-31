@@ -12,185 +12,88 @@ import pdf from "../../Assets/images/pdf.png";
 import RightSidebarGlobal from '../../Components/RightSidebarGlobal';
 import { BASE_URL } from "../../routes/config";
 import Loader from '../../Components/Loader';
+import { TenderPDFFolder } from '../../routes/addresses';
+import useFetchTenderNotice from '../../Hooks/API/useFetchTenderNotice';
+import { sortNewestFirst } from '../../Hooks/sortNewestFirst';
+import { isNewNotice } from '../../Hooks/isNewNotice';
 
 function TendersPage() {
+  const { getPageData, loading } = useFetchTenderNotice('/Wapi/tenderlst');
 
-  const [getPageData, setPageData] = useState([]);
-  const [getPageTitle, setPageTitle] = useState('');
-  const [getFolderLocation, setFolderLocation] = useState('');
-  const [loading, setLoading] = useState(true);
-
-  let pageDataStore = [];
-
-  const pageContentData = {
-      pageTitle: 'Tenders',
-      pageContent: getPageData?.body
-    }
  
 
-  const fetchdata = ()=>{
-    axios.post(`${BASE_URL}/wapi/getdoclist`,
-    {
-      auth_key:"xxxxx",
-      doc_type: 2
-    }
-    // ,
-    // {
-    //     headers: {
-    //         Authorization: loginData.token,
-    //     },
-    // }
-    ).then(res => {
+  // const fetchdata = ()=>{
+  //   axios.post(`${BASE_URL}/Wapi/tenderlst`,
+  //   {
+  //     auth_key:"xxxxx",
+  //   }
+  //   // ,
+  //   // {
+  //   //     headers: {
+  //   //         Authorization: loginData.token,
+  //   //     },
+  //   // }
+  //   ).then(res => {
 
-      if(res.status == '200'){
-        console.log(res, 'ffffffff', res.data.suc);
+  //     if(res.status == '200'){
+  //       // console.log(res, 'ffffffff', res.data.suc);
         
-        if(res.data.suc > 0){
-          setPageData(res?.data?.msg);
-          setPageTitle(res.data.title);
-          setFolderLocation(res?.data?.folder_name);
-          setLoading(false);
-          console.log(res , 'uuuuuuuuuuuuuuuuuuuuuu', res?.data?.msg);
-
-            // pageDataCheck = res.data.status;
-        } else {
-          setPageData([0])
-          // pageDataCheck = res.data.status;
-        }
+  //       if(res.data.suc > 0){
+  //         setPageData(res?.data?.msg);
+  //         setLoading(false);
+  //         // console.log(res , 'uuuuuuuuuuuuuuuuuuuuuu', res?.data?.msg);
+  //       } else {
+  //         setPageData([0])
+  //         // pageDataCheck = res.data.status;
+  //       }
   
-        }
+  //       }
 
-    }) 
+  //   }) 
 
-   }
+  //  }
 
-  const [searchText, setSearchText] = useState('');
-  const [searchedColumn, setSearchedColumn] = useState('');
-  const searchInput = useRef(null);
-  const handleSearch = (selectedKeys, confirm, dataIndex) => {
-    confirm();
-    setSearchText(selectedKeys[0]);
-    setSearchedColumn(dataIndex);
-  };
-  const handleReset = (clearFilters) => {
-    clearFilters();
-    setSearchText('');
-  };
-  const getColumnSearchProps = (dataIndex) => ({
-    filterDropdown: ({ setSelectedKeys, selectedKeys, confirm, clearFilters, close }) => (
-      <div
-        style={{
-          padding: 8,
-        }}
-        onKeyDown={(e) => e.stopPropagation()}
-      >
-        <Input
-          ref={searchInput}
-          placeholder={`Search ${dataIndex}`}
-          value={selectedKeys[0]}
-          onChange={(e) => setSelectedKeys(e.target.value ? [e.target.value] : [])}
-          onPressEnter={() => handleSearch(selectedKeys, confirm, dataIndex)}
-          style={{
-            marginBottom: 8,
-            display: 'block',
-          }}
-        />
-        <Space>
-          <Button
-            type="primary"
-            onClick={() => handleSearch(selectedKeys, confirm, dataIndex)}
-            icon={<SearchOutlined />}
-            size="small"
-            style={{
-              width: 90,
-            }}
-          >
-            Search
-          </Button>
-          <Button
-            onClick={() => clearFilters && handleReset(clearFilters)}
-            size="small"
-            style={{
-              width: 90,
-            }}
-          >
-            Reset
-          </Button>
-          <Button
-            type="link"
-            size="small"
-            onClick={() => {
-              confirm({
-                closeDropdown: false,
-              });
-              setSearchText(selectedKeys[0]);
-              setSearchedColumn(dataIndex);
-            }}
-          >
-            Filter
-          </Button>
-          <Button
-            type="link"
-            size="small"
-            onClick={() => {
-              close();
-            }}
-          >
-            close
-          </Button>
-        </Space>
-      </div>
-    ),
-    filterIcon: (filtered) => (
-      <SearchOutlined
-        style={{
-          color: filtered ? '#1677ff' : undefined,
-        }}
-      />
-    ),
-    onFilter: (value, record) =>
-      record[dataIndex].toString().toLowerCase().includes(value.toLowerCase()),
-    onFilterDropdownOpenChange: (visible) => {
-      if (visible) {
-        setTimeout(() => searchInput.current?.select(), 100);
-      }
-    },
-    render: (text) =>
-      searchedColumn === dataIndex ? (
-        <Highlighter
-          highlightStyle={{
-            backgroundColor: '#ffc069',
-            padding: 0,
-          }}
-          searchWords={[searchText]}
-          autoEscape
-          textToHighlight={text ? text.toString() : ''}
-        />
-      ) : (
-        text
-      ),
-  });
+
+  
+
   const columns = [
     {
       title: 'Name',
-      dataIndex: 'doc_title',
-      key: 'doc_title',
+      dataIndex: 'subject',
+      key: 'subject',
       width: '70%',
-      ...getColumnSearchProps('doc_title'),
+      onCell: () => ({ style: { overflowWrap: 'anywhere' } }),
+      render: (subject, record) => (
+        <>
+          {subject}
+          {isNewNotice(record?.created_at) && <span className="new_badge">New</span>}
+        </>
+      ),
+      // ...getColumnSearchProps('subject'),
+    },
+    {
+      title: 'Date',
+      dataIndex: 'created_at',
+      key: 'created_at',
+      width: '15%',
+      onCell: () => ({ style: { whiteSpace: 'nowrap' } }),
+      // 2026-12-29 -> 29-12-2026
+      render: (date) => date ? date.slice(0, 10).split('-').reverse().join('-') : '-',
     },
     {
       title: 'Download',
-      dataIndex: 'document',
-      key: 'document',
-      width: '30%',
+      dataIndex: 'file_name',
+      key: 'file_name',
+      width: '15%',
+      onCell: () => ({ style: { whiteSpace: 'nowrap' } }),
      //  ...getColumnSearchProps('document'),
-     render: (document) => <a href={BASE_URL +'/'+ getFolderLocation + document} className='docDownload' target='_blank'>
+     render: (document) => <a href={BASE_URL +'/'+ TenderPDFFolder + document} className='docDownload' target='_blank'>
        <i class="fa fa-download" aria-hidden="true"></i> Download</a>,
     }
   ];
 
    useEffect(()=>{
-    fetchdata();
+    // fetchdata();
    },[])
 
   return (
@@ -199,20 +102,15 @@ function TendersPage() {
     <div class="inner_page_Sec">
     <div class="col-sm-8 float-left left_sec searchPageTop">
 
-    <h1>Notice / Tender</h1>
+    <h1>Tender</h1>
 
-    <p>Coming Soon</p>
-
-    {/* {loading ?(
+    {loading ?(
       <Loader align = {'center'} gap = {'middle'} size = {'large'} />
     ):(
       <>
-    <h1>{getPageTitle}</h1>
-    <Table columns={columns} dataSource={getPageData} scroll={{
-        x: 'max-content',
-      }} />
+    <Table columns={columns} dataSource={sortNewestFirst(getPageData)} />
       </>
-    )} */}
+    )}
 
 
     

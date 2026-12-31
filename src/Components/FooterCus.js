@@ -87,12 +87,12 @@ useEffect(() => {
     <h2>More Links</h2>
     <ul>
     <li><Link to="/">Home</Link></li> 
-    <li><Link to="/about">About</Link></li> 
-    <li><Link to="/department">Department </Link></li> 
+    <li><Link to="/who-we-are">Who We Are?</Link></li> 
+    <li><Link to="/marketing-procurement">Marketing Procurement </Link></li> 
     <li><Link to="/publication-reports">Publication & Reports</Link></li> 
     <li><Link to="/society-corner">Society's Corner</Link></li> 
     <li><Link to="/events">Events</Link></li> 
-    <li><Link to="/notificationsorders">Notice & Tenders</Link></li> 
+    <li><Link to="/tenders">Notice & Tenders</Link></li> 
     <li><Link to="/faq">FAQ</Link></li> 
     <li><Link to="/circulars">Circulars</Link></li> 
     <li><Link to="/gallery">Gallery</Link></li> 
@@ -123,11 +123,12 @@ useEffect(() => {
     </div>
 </div>
 	
-<div class="footerWhite">Copyright © 2024 The W.B.S Co-Operative Marketing Federation Ltd (Benfed). All rights reserved.</div>
+<div class="footerWhite">Copyright © 2025 The W.B.S Co-Operative Marketing Federation Ltd (Benfed). All rights reserved.</div>
 	
-{/* <a href="#" class="scroll_top"> <img src={`${scroll_top}`} alt=""/> </a> */}
 
-<Link onClick={scrollToTop} className={`scroll-to-top-button ${showButton ? "visible" : ""}`}> <img src={`${scroll_top}`} alt=""/> </Link>
+ <div onClick={scrollToTop} className={`scroll-to-top-button ${showButton ? "visible" : ""}`} style={{ cursor: 'pointer' }}>
+  <img src={scroll_top} alt="Scroll to Top"/>
+</div>
 
     </>
   )

@@ -28,19 +28,156 @@ function MarketingProcurement (){
       <li>Block Extension Officer certifies proof of receipt of paddy at the Rice Mill. Entered into the Register of Rice Mill.</li>
     </ul> */}
 
-<p>The West Bengal State Cooperative Marketing Federation Ltd. (BENFED) is the Apex (state level) Cooperative Society for the Marketing Sector.</p>
-<p>  BENFED&rsquo;s members are the Marketing and Processing Cooperative Societies all over the state. The Primary Agricultural Credit Cooperative Societies (PACSs) may become nominal members of BENFED.</p>
-<p>  BENFED being a Cooperative Society is governed by its Management <em>i.e. </em>the Board of Directors or by the Special Officer in absence of a Board. The Managing Director is the highest designated officer of BENFED and presently the Additional Chief Secretary of the Cooperation Department is the Managing Director of BENFED. </p>
-<p>  BENFED has one Head Office at Southend Conclave, 1582, Rajdanga Main Road, Kasba, Kolkata and eighteen branches (district offices) at different districts of the state.</p>
-<p>  BENFED Head Office works under two divisions viz. Administration division and Business division. Marketing Department comes under the purview of the Business division being purely dealt in business activities. The Administration division is headed by the General Manager (Administration) and the Business division is headed by the General Manager (Business).</p>
-<p>  The Marketing Department is headed by the Manager (Marketing). Other officers in this Department are in the ranks of Deputy Manager, Assistant Manager, Deputy Manager (Accounts) Marketing Executive (contractual employment). Other staffs include the Assistant, Accounts Assistant (contractual employment) and Sub-staffs.</p>
-<p>  Marketing Department organizes for and undertakes procurement of different agricultural produces e.g. grains (Chiefly paddy), vegetables (Mainly potato), pulses (Urad, lentil etc.), oilseeds (Sesamum, Mustard, Sunflower etc.) etc. both at Minimum Support Price (MSP) & Market price for disposal in the open market or supply to the Government Agencies/Department <em>i.e.</em> Food Corporation of India (FCI), Dept. of Food & Supplies, Govt. of West Bengal (DFS), Jute Corporation of India (JCI), National Cooperative Marketing Federation of India Ltd. (NAFED) as per instruction, through the network of PAMS, PACS and other type of Cooperative Societies so as to prevent distress sale by the small and marginal farmers and also to provide foodgrains for different flagship government programme like NFSA, RKSY, MMS, ICDS <em>etc.</em></p>
+    <p>
+The Marketing Department is headed by the Manager (Marketing) under the supervision of General Manager (Business). Other officers in this Department assigned to specific responsibilities are in the ranks of Deputy Manager, Assistant Manager, Deputy Manager (Accounts), Marketing Executive (contractual employment). Other staff include the Assistant, Accounts Assistant (contractual employment), and Sub-staff.
+</p>
+
+<p>Marketing Department responsible and undertakes procurement of different agricultural produces from farmers through co-operative 
+  societies that includes grains (Chiefly paddy), vegetables (Mainly potato), pulses (Urad, lentil etc.), oilseeds (Sesame, Mustard, Sunflower etc.), 
+  Jute both at Minimum Support Price (MSP) & Market price depending on schemes. Procured commodity then supplied to the Government 
+  Agencies/Department i.e. <a href="https://food.wb.gov.in/" target="_blank">Department of Food & Supplies, Government of West Bengal</a> (DFS), 
+  <a href="https://fci.gov.in/" target="_blank">Food Corporation of India (FCI)</a>, 
+  <a href="http://www.jutecorp.in/" target="_blank">Jute Corporation of India (JCI)</a>,  
+  <a href="https://www.nafed-india.com/" target="_blank">National Cooperative Marketing Federation of India Ltd. (NAFED)</a>   
+  as per instruction and terms laid. BENFED is playing its small yet important role in the flagship Government initiatives of 
+  Food Security and Price Stabilization of Agricultural commodities. </p>
+
+
+
+<p>The performance of BENFED in Decentralized Paddy Procurement Operation under the supervision 
+  of Department of Food & Supplies, Government of West Bengal in recent past is given here:-</p>
+<div className="table_data">
+  <table border="0" cellspacing="0" cellpadding="0">
+  <thead>
+    <tr>
+      <th>Sl No.</th>
+      <th>Name of KMS</th>
+      <th>Districts covered</th>
+      <th>Total No of Co operative Society involved</th>
+      <th>No of Rice Mill attached</th>
+      <th>Paddy Procured (in Lakh MT)</th>
+      <th>Minimum Support Price (MSP)/MT in Rs.</th>
+      <th>Value of Paddy Procured (Rs.)</th>
+      <th>Resultant Rice (in Lakh MT)</th>
+      <th>No of Farmers benefitted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>2021-22</td>
+      <td>20</td>
+      <td>535</td>
+      <td>341</td>
+      <td>5.08</td>
+      <td>19400</td>
+      <td>985.58</td>
+      <td>3.45</td>
+      <td>257639</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>2022-23</td>
+      <td>20</td>
+      <td>460</td>
+      <td>314</td>
+      <td>4.50</td>
+      <td>20400</td>
+      <td>918.38</td>
+      <td>3.06</td>
+      <td>213708</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>2023-24</td>
+      <td>20</td>
+      <td>539</td>
+      <td>316</td>
+      <td>4.54</td>
+      <td>21830</td>
+      <td>993.01</td>
+      <td>3.09</td>
+      <td>141857</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>2024-25</td>
+      <td>20</td>
+      <td>512</td>
+      <td>351</td>
+      <td>5.24</td>
+      <td>23000</td>
+      <td>1205.67</td>
+      <td>3.56</td>
+      <td>159616</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<h2>FLOWCHART PROVIDING A OVERALL GLIMPSE OF PADDY PROCUREMENT:-</h2>
 
 <p><img src={`${chart_market}`} alt=""/></p>
 
-<h2>Oilseeds & pulses procurement</h2>
-<p >BENFED participates in procurement of different agricultural produces, <em>e.g</em>. grains, vegetables (mainly potato), oilseeds, pulses & spices etc. both at MSP and Market price for disposal in the open market or supply to the Government Agencies. Very limited success in procuring Urad, Sesame <em >etc.</em> have been registered.</p>
-<p>  During the last few years, the procurement of Urad in 2016-17 crop season and Mustard in 2017-18 marketing season was carried out in conjunction with NAFED who had been the Central level agency for procurement of these Ravi Crops. </p>
+<h2>Oilseeds & Pulses Procurement</h2>
+<p >Besides Food Grain production and availability of various Oil Seed and Pulses are crucial elements of food security in 
+  India. These commodities are price sensitive in nature being consumed significantly in India. As per as BENFED concerned, 
+  the following procurement initiatives were undertaken in conjunction with NAFED who had been the Central level agency 
+  for procurement of these Ravi Crops.</p>
+
+<div className="table_data">
+  <table border="0" cellpadding="0" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Sl. No.</th>
+      <th>Marketing Season</th>
+      <th>Districts Covered</th>
+      <th>No of Co-operative Society Involved</th>
+      <th>Name of Oilseed/Pulses</th>
+      <th>Procurement Qty. (in Qtl.)</th>
+      <th>Minimum Support Price (MSP)/Qtl in Rs.</th>
+      <th>Overall Value of Procurement (Rs. crore)</th>
+      <th>No. of Farmers Benefitted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>2017-18</td>
+      <td>4</td>
+      <td>24</td>
+      <td>SESAME</td>
+      <td>37398.00</td>
+      <td>5000</td>
+      <td>18.70</td>
+      <td>2842</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>2018-19</td>
+      <td>4</td>
+      <td>37</td>
+      <td>URAD DAL</td>
+      <td>67893.00</td>
+      <td>5400</td>
+      <td>36.66</td>
+      <td>9029</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>2018-19</td>
+      <td>1</td>
+      <td>13</td>
+      <td>MUSTARD</td>
+      <td>8266.00</td>
+      <td>4000</td>
+      <td>3.31</td>
+      <td>2170</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
 
     </div>
     <div class="col-sm-4 float-left">

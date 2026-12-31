@@ -29,7 +29,7 @@ function Services() {
       pageDataStore = res.data
       setPageData(pageDataStore)
       resolve(res.data);
-      console.log(pageDataStore.title, 'ddddddd' , res);
+      // console.log(pageDataStore.title, 'ddddddd' , res);
       }
       }).then(() =>{
       pageDataStore = []

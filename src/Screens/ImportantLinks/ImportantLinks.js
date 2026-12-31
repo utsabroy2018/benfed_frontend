@@ -32,7 +32,7 @@ const fetchdata = ()=>{
          setImportantLinks(res?.data?.msg);
          setLoading(false);
          // setFolderLocation()
-         console.log(res.data.msg[0].title , 'uuuuuuuuuuuuuuuuuuuuuu', res?.data?.msg);
+        //  console.log(res.data.msg[0].title , 'uuuuuuuuuuuuuuuuuuuuuu', res?.data?.msg);
 
          // pageDataCheck = res.data.status;
      } else {
@@ -67,7 +67,7 @@ useEffect(()=>{
     <Loader align = {'center'} gap = {'middle'} size = {'large'} />
     ):(
     <> 
-    <ul>
+    <ul className='list_cus'>
     {getImportantLinks.map(item=>
 
     <li><Link to={item.links} target="_blank"> {item.title}</Link> </li>

@@ -21,6 +21,7 @@ const [loading, setLoading] = useState(true);
 
 
     const fetchdata = async ()=>{
+      
 
     axios.post(`${BASE_URL}/wapi/faqlist`,
       {
@@ -33,14 +34,14 @@ const [loading, setLoading] = useState(true);
       //     },
       // }
       ).then(res => {
-  
+        // console.log('rruuuuuuuuurrrr', res);
         if(res.status == '200'){
-          // console.log('rrrrrr', res?.data?.msg);
+          
           if(res.data.suc > 0){
             setFaqData(res?.data?.msg);
             setLoading(false)
               // setFolderLocation()
-              console.log('rrrrrr', res?.data?.msg);
+              // console.log('rrrrrr', res?.data?.msg);
   
               // pageDataCheck = res.data.status;
           } else {

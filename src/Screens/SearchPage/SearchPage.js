@@ -269,10 +269,10 @@ console.log(params)
 // var pageDataCheck;
 
 // const searchData = location.state || {select_district:params.select_district,select_range:params.select_range, soc_type_id: 0, socname: ''};
-console.log(location.state)
+// console.log(location.state)
 const searchData = location.state? location.state:{select_district:params.get('select_district'),select_range:params.get('select_range'), soc_type_id: 0, socname: ''};
 
-console.log(searchData);
+// console.log(searchData);
 
 
 // soc_type_id: searchData.select_type == '' ? 0 : searchData.select_type,

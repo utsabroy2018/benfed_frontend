@@ -42,7 +42,7 @@ const fetchdata = ()=>{
  //     },
  // }
  ).then(res => {
-  console.log(res , 'uuuuuuuuuuuuuuuuuuuuuu', res?.data?.msg);
+  // console.log(res , 'uuuuuuuuuuuuuuuuuuuuuu', res?.data?.msg);
    if(res.status == '200'){
      
      if(res.data.suc > 0){
@@ -51,7 +51,7 @@ const fetchdata = ()=>{
          setFolderLocation(res?.data?.folder_name);
          setLoading(false);
          // setFolderLocation()
-         console.log(res , 'uuuuuuuuuuuuuuuuuuuuuu', res?.data?.msg);
+        //  console.log(res , 'uuuuuuuuuuuuuuuuuuuuuu', res?.data?.msg);
 
          // pageDataCheck = res.data.status;
      } else {

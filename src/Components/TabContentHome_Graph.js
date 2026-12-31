@@ -19,16 +19,17 @@ function TabContentHome_Graph() {
     const items = [
       {
         key: '1',
-        label: 'Procurement',
-        // children: <marquee className="marq" height="350px" direction="up" scrollamount="4" loop=""><Procurement wordCount={_tender_WordCount}/></marquee>,
-        children: <Procurement wordCount={_tender_WordCount}/>,
-      },
-      {
-        key: '2',
         label: 'Business Financial',
         // children: <marquee className="marq" height="350px" direction="up" scrollamount="4" loop=""><BusinessFinancial wordCount={_importantLinks_WordCount}/></marquee>,
         children: <BusinessFinancial wordCount={_importantLinks_WordCount}/>,
       },
+      {
+        key: '2',
+        label: 'Procurement',
+        // children: <marquee className="marq" height="350px" direction="up" scrollamount="4" loop=""><Procurement wordCount={_tender_WordCount}/></marquee>,
+        children: <Procurement wordCount={_tender_WordCount}/>,
+      }
+      
     ];
     
   return (

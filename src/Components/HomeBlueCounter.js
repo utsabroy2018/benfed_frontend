@@ -11,7 +11,7 @@ function HomeBlueCounter(
   return (
     <>
 
-    <div class="col-sm-3 float-left blue_sec_box">
+    <div class="col-sm-4 float-left blue_sec_box">
     <div class="icon_box icon_see_Grn"  className={`icon_box icon_see_${class_cus}`}>
     <img src={counter_img} alt=""/>
     </div>

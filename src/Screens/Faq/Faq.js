@@ -9,7 +9,7 @@ function Faq() {
     <div class="wrapper">
     <div class="inner_page_Sec">
     <div class="col-sm-8 float-left left_sec faqPage">
-    <h1>Faq</h1>
+    <h1>FAQ</h1>
     <FaqPage iconPosition={'end'} SlNO_need= {true} />
     </div>
     <div class="col-sm-4 float-left">

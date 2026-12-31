@@ -36,22 +36,15 @@ function AvailableProduct({ rowCounter, pagination, searchShow }) {
     setFilteredData(filtered);
   };
 
-  // const handleSearchProduct = (e) => {
-  //   const value = e.target.value.toLowerCase();
-  //   setSearchTextProduct(value);
-  //   const filtered = getAvailablePro.filter((item) =>
-  //     item.prod_desc.toLowerCase().includes(value)
-  //   );
-  //   setFilteredData(filtered);
-  // };
+
 
   const columns = [
-    {
-      title: 'District Name',
-      dataIndex: 'district_name',
-      defaultSortOrder: 'descend',
-      sorter: (a, b) => a.district_name.localeCompare(b.district_name),
-    },
+    // {
+    //   title: 'District Name',
+    //   dataIndex: 'district_name',
+    //   defaultSortOrder: 'descend',
+    //   sorter: (a, b) => a.district_name.localeCompare(b.district_name),
+    // },
     {
       title: 'Company Name',
       dataIndex: 'comp_name',
@@ -62,11 +55,11 @@ function AvailableProduct({ rowCounter, pagination, searchShow }) {
       dataIndex: 'prod_desc',
       sorter: (a, b) => a.prod_desc.localeCompare(b.prod_desc),
     },
-    {
-      title: 'Stock Quantity',
-      dataIndex: 'stock_qty',
-      sorter: (a, b) => a.stock_qty - b.stock_qty,
-    },
+    // {
+    //   title: 'Stock Quantity',
+    //   dataIndex: 'stock_qty',
+    //   sorter: (a, b) => a.stock_qty - b.stock_qty,
+    // },
   ];
 
   const onChange = (pagination, filters, sorter, extra) => {
@@ -85,7 +78,6 @@ function AvailableProduct({ rowCounter, pagination, searchShow }) {
         <>
         {searchShow &&(
           <div className='search_district'>
-          {/* <label>Search: </label> */}
           <Input
             placeholder="Search District Or Product"
             value={searchText}
@@ -105,8 +97,15 @@ function AvailableProduct({ rowCounter, pagination, searchShow }) {
             }}
             pagination={pagination}
           />
+
+
+
+
         </>
       )}
+
+      
+
     </>
   );
 }

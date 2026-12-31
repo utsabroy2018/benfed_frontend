@@ -11,7 +11,7 @@ function Loader({
 //     <Spin size="large" />
 //   </Flex>
 
-<Flex align={align} gap={gap}  vertical>
+<Flex align={align} gap={gap} vertical>
 {/* <Spin size="small" />
 <Spin /> */}
 <Spin size={size} />
